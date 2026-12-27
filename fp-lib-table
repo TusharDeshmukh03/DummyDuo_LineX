@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "Connector_FFC-FPC.3dshapes") (type "KiCad") (uri "C:/Users/Tushar_Deshmukh/Downloads/Connector_FFC-FPC.3dshapes") (options "") (descr ""))
+	(lib (name "buck") (type "KiCad") (uri "${KIPRJMOD}/buck.pretty") (options "") (descr ""))
+)
